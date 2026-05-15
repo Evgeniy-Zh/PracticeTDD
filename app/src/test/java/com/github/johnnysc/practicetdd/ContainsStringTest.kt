@@ -1,5 +1,6 @@
 package com.github.johnnysc.practicetdd
 
+import com.github.johnnysc.practicetdd.contains.Contains
 import org.junit.Assert.assertEquals
 import org.junit.Test
 
