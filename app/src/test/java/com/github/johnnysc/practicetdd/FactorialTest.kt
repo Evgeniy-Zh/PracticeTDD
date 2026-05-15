@@ -1,5 +1,6 @@
 package com.github.johnnysc.practicetdd
 
+import com.github.johnnysc.practicetdd.factorial.Factorial
 import org.junit.Assert.assertEquals
 import org.junit.Test
 import java.math.BigInteger
