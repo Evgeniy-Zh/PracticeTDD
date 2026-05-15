@@ -2,6 +2,10 @@ package com.github.johnnysc.practicetdd
 
 import androidx.lifecycle.LifecycleOwner
 import androidx.lifecycle.Observer
+import com.github.johnnysc.practicetdd.filter.Good
+import com.github.johnnysc.practicetdd.filter.GoodFilter
+import com.github.johnnysc.practicetdd.filter.OS
+import com.github.johnnysc.practicetdd.filter.ProcessorType
 import org.junit.Assert.assertEquals
 import org.junit.Test
 
@@ -215,5 +219,9 @@ class MainViewModelTest {
 
         override fun <T> map(mapper: Good.Mapper<T>): T =
             mapper.map(ram, os, displaySize, processor, price)
+
+        override fun match(filter: GoodFilter): Boolean {
+            return filter.map(ram, os, displaySize, processor, price)
+        }
     }
 }
