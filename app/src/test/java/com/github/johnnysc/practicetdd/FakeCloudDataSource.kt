@@ -1,5 +1,6 @@
 package com.github.johnnysc.practicetdd
 
+import com.github.johnnysc.practicetdd.data.CloudDataSource
 import java.net.UnknownHostException
 
 class FakeCloudDataSource(private val order: Order) : CloudDataSource {

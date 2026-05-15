@@ -4,6 +4,8 @@ import com.github.johnnysc.practicetdd.FakeCacheDataSource.Companion.CACHE_LOAD
 import com.github.johnnysc.practicetdd.FakeCacheDataSource.Companion.CACHE_SAVE
 import com.github.johnnysc.practicetdd.FakeCloudDataSource.Companion.CLOUD
 import com.github.johnnysc.practicetdd.FakeHandleError.Companion.HANDLE
+import com.github.johnnysc.practicetdd.data.ListRepository
+import com.github.johnnysc.practicetdd.data.LoadResult
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Before

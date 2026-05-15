@@ -1,5 +1,6 @@
 package com.github.johnnysc.practicetdd
 
+import com.github.johnnysc.practicetdd.data.CacheDataSource
 import org.junit.Assert.assertEquals
 
 class FakeCacheDataSource(private val order: Order) : CacheDataSource {

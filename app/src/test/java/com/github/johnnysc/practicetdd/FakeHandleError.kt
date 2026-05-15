@@ -1,5 +1,6 @@
 package com.github.johnnysc.practicetdd
 
+import com.github.johnnysc.practicetdd.data.HandleError
 import org.junit.Assert.assertEquals
 
 class FakeHandleError(private val order: Order) : HandleError {
