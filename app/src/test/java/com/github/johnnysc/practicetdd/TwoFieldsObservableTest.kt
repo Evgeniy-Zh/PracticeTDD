@@ -1,5 +1,8 @@
 package com.github.johnnysc.practicetdd
 
+import com.github.johnnysc.practicetdd.observer.TwoFieldsObject
+import com.github.johnnysc.practicetdd.observer.TwoFieldsObjectObserver
+import com.github.johnnysc.practicetdd.observer.TwoFieldsObservable
 import junit.framework.TestCase.assertEquals
 import org.junit.Test
 
