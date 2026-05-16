@@ -2,6 +2,11 @@ package com.github.johnnysc.practicetdd
 
 import androidx.lifecycle.LifecycleOwner
 import androidx.lifecycle.Observer
+import com.github.johnnysc.practicetdd.domain.MessageDomain
+import com.github.johnnysc.practicetdd.domain.PagingRepository
+import com.github.johnnysc.practicetdd.presentation.Communication
+import com.github.johnnysc.practicetdd.presentation.MessageUi
+import com.github.johnnysc.practicetdd.presentation.PagingViewModel
 import org.junit.Assert.assertEquals
 import org.junit.Test
 
